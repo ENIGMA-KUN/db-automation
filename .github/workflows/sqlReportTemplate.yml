@@ -124,7 +124,7 @@ jobs:
       # Upload SQL Package Results
       - name: Upload SQL Package Results
         id: sqlpackage_results
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: ${{ inputs.report_artifact_name }}
           path: ${{ github.workspace }}/${{ inputs.working_directory }}/${{ env.OUTPUT_PATH }}
